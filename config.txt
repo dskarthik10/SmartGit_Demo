@@ -1,0 +1,2 @@
+SmartGit SCM Demonstration Project
+Version 2.0
