@@ -1,1 +1,1 @@
-Sample configuration test
+Payment feature under development
